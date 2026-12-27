@@ -24,6 +24,8 @@ I like taking a problem from raw input to a working product: the model, the pipe
 
 ---
 
+<p align="center"><img src="assets/ichigo.gif" width="480" alt="Ichigo Kurosaki"/></p>
+
 ## 💻 Tech Stack
 
 ### 🧠 Languages
@@ -145,7 +147,5 @@ LLM applications and agents, retrieval, applied machine learning, and the backen
 - Oracle Cloud Infrastructure Certified AI Foundations Associate (2026)
 
 ---
-
-<p align="center"><img src="assets/ichigo.gif" width="480" alt="Ichigo Kurosaki"/></p>
 
 <p align="center"><i>Let AI do the thinking it is good at. Let code guard what must be right. ⚔️</i></p>
