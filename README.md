@@ -146,4 +146,6 @@ LLM applications and agents, retrieval, applied machine learning, and the backen
 
 ---
 
+<p align="center"><img src="assets/ichigo.gif" width="480" alt="Ichigo Kurosaki"/></p>
+
 <p align="center"><i>Let AI do the thinking it is good at. Let code guard what must be right. ⚔️</i></p>
