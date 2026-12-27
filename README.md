@@ -24,9 +24,8 @@ I like taking a problem from raw input to a working product: the model, the pipe
 
 ---
 
-<p align="center"><img src="assets/ichigo.gif" width="480" alt="Ichigo Kurosaki"/></p>
-
 ## 💻 Tech Stack
+<p align="center"><img src="assets/ichigo.gif" width="480" alt="Ichigo Kurosaki"/></p>
 
 ### 🧠 Languages
 <p>
