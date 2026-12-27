@@ -1,136 +1,80 @@
-<!-- Header with animated typing effect -->
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&pause=1000&color=00D9FF&center=true&vCenter=true&width=1000&lines=Kushal+Raj+G+S;Building+AI+Products+That+Actually+Scale;Product+Developer+%7C+Systems+Builder" />
-</h1>
+# Hi, I'm Kushal Raj G S
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Kushal-Raj-G-S&label=Profile%20views&color=0e75b6&style=flat" />
-  <a href="https://github.com/Kushal-Raj-G-S?tab=followers"><img src="https://img.shields.io/github/followers/Kushal-Raj-G-S?label=Followers&style=social"></a>
-  <a href="https://github.com/Kushal-Raj-G-S"><img src="https://img.shields.io/github/stars/Kushal-Raj-G-S?label=Stars&style=social"></a>
-</p>
+**AI engineer in the making. I build LLM, ML and data systems end to end, and check what they output.**
 
-<p align="center">
-  <i>Designing scalable systems. Shipping real products. Not just writing code.</i>
-</p>
+I like taking a problem from raw input to a working product: the model, the pipeline around it, the API, the screen, and the checks that catch it when it is wrong. My rule across projects is simple: let AI do the language and the judgement it is good at, and let plain code decide anything that must be right every time.
 
----
+B.E. in AI & ML at BMSIT, Bengaluru (2023 – 2027) · CGPA 8.98
 
-## 🚀 About Me
+[Portfolio](https://www.kushalrajgs.in) · [LinkedIn](https://www.linkedin.com/in/kushal-raj-g-s/)
 
-I build **end-to-end AI-driven systems** — from backend architecture to production-ready products.
+- AI Intern at FinArna Technologies (Feb – Aug 2026): built VITAL, a camera-based triage system
+- Won 5 national hackathons, and placed in the top 1% at Smart India Hackathon
+- Published and presented at an IEEE conference (Best Paper)
+- Two Oracle certifications: Agentic AI and AI Foundations
 
-Focused on:
-- Scalable backend systems  
-- AI-powered applications  
-- Product-first engineering  
+## Projects
 
----
+### [VITAL](https://github.com/Kushal-Raj-G-S/Vision-Based-Intelligent-Triage-and-Autonomous-Lifesign-Analytics) · contactless triage from a webcam
+Reads heart rate, breathing, HRV and stress from ordinary video. Fixed rules set the priority; AI agents only explain it.
+- Signal pipeline: face tracking, CHROM/POS pulse extraction from skin colour, adaptive filtering and spectral analysis
+- Gradient-boosted trees and a convolutional tracker, averaged, trained on data from 75 people
+- Heart-rate error of 3.4 BPM on recorded video, tested on people the models never saw
+- Rejects 94% of signals with no pulse instead of guessing
+- Models run live in plain NumPy, checked against the originals, with a classical method as fallback
+- Three CrewAI agents explain the ESI 1 to 5 priority that a rule engine computes
 
-## 💻 Technical Skills
+`Python` `OpenCV` `PyTorch` `Scikit-learn` `NumPy` `CrewAI` `Flask`
 
-### 🧠 Languages
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
-</p>
+### [Roast](https://github.com/Kushal-Raj-G-S/Roast-Turn-Brutal-Reviews-into-Engineering-Tickets) · reviews into engineering tickets · [roast.systems](https://roast.systems)
+Groups app reviews by meaning and turns each group into a ticket with a likely root cause.
+- Scaled to 2.1M+ reviews, filtering out noise before any model sees it
+- A 4-tier embedding fallback, so one provider going down does not stop a run
+- Similar reviews are clustered with FAISS and ranked into tickets by priority
+- 5-step LangGraph root-cause agent: keyword and meaning search, reranking, and RAGAS faithfulness scores
+- Checks whether a fixed issue has come back
+- Data platform with Kafka (dead-letter topic, safe repeat delivery), Airflow, BigQuery, dbt, Terraform and Kubernetes, with 6 blocking CI jobs
 
-### ⚙️ Backend & Systems
-<p>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/REST_API-000000?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Async_Processing-FF6F00?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Hyperledger-2F3134?style=for-the-badge"/>
-</p>
+`FastAPI` `Next.js` `PostgreSQL` `FAISS` `Qdrant` `LangGraph` `Kafka`
 
-### 🌐 Frontend & Infra
-<p>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Neon-00E599?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-</p>
+### [Baxel](https://github.com/Kushal-Raj-G-S/Baxel-Spec-to-Backend-Architect) · product spec to backend · [baxel.live](https://www.baxel.live)
+Turns a plain-language description into a schema, APIs and a runnable NestJS or FastAPI project.
+- Finds the entities in your description, with a model, then GLiNER, then rules as fallbacks
+- Retrieval over 135 design blueprints to guide the design
+- Produces 8 validated outputs: tech stack, login design, schema, endpoints, business rules, DevOps files, design notes and a resilience report
+- Large-spec schema generation cut from 249s to 49s by designing groups of tables in parallel
+- Four review agents (DBA, Security, PM, Chaos) audit the design
+- The project code is generated by templates, not by a model: SQL migrations, JWT login and per-user data access
 
-### 🤖 AI / ML
-<p>
-  <img src="https://img.shields.io/badge/RAG-FF4B4B?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/FAISS-005571?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/CNN-FF6F00?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/LSTM-6A1B9A?style=for-the-badge"/>
-</p>
+`FastAPI` `Next.js` `Supabase` `NVIDIA NIM` `Instructor` `FAISS`
 
-### 🛠️ Tools
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white"/>
-</p> 
+### [Varinth](https://github.com/Kushal-Raj-G-S/Varinth-Agentic-AI-Verification-Platform) · verifies AI answers about code · [live](https://varinth-agentic-ai-verification-pla.vercel.app)
+Checks each claim against the real files and cites the lines. No evidence, no "supported".
+- Splits an answer into claims and returns a proof record for each, with file and line numbers
+- A Critic, Verifier and Judge agent chain; the final verdict comes from fixed rules
+- Gives a trust score weighted by how important each claim is, and suggests corrections
+- Two MCP tools for Claude Desktop and Cursor, plus a GitHub Action that checks pull request descriptions
+- Hashed API keys, rate limits, row-level security and 68 passing tests
 
----
+`MCP` `FastAPI` `Next.js` `Supabase` `GitHub Actions`
 
-## 🧩 Featured Projects
+## Skills
 
-### 🔥 Roast – AI Review Intelligence Platform
-- Scaled a full-stack review analytics platform (Next.js, FastAPI, Supabase) to process **200K reviews in 2.66 minutes (~1.2K/sec)** using batched embedding pipelines and async execution, reducing timeout failures by 40%.  
+**Languages:** Python, SQL, TypeScript
 
-- Designed an AI clustering pipeline using vector embeddings with LLM-generated summaries and RCA, processing **100K+ reviews**, reducing embedding API calls by 98% and cutting triage time from 8 hours to 15 minutes.  
+**AI and LLM:** RAG, agents, MCP, LangGraph, CrewAI, LangChain, NVIDIA NIM, RAGAS
 
-- Built a **multi-version shadow processing system (v1/v2/v3)** enabling safe rollout, drift monitoring, and regression analysis with AI-enriched outputs in ~5 minutes for large-scale datasets.  
+**ML:** PyTorch, Scikit-learn, gradient boosting, CNNs, OpenCV, embeddings, FAISS, Qdrant
 
-- Developed a real-time analytics dashboard with sentiment scoring and drift indicators using optimized PostgreSQL query paths for low-latency insights.  
+**Backend and web:** FastAPI, Flask, PostgreSQL, Supabase, Next.js, React
 
----
+**Data and DevOps:** Kafka, Airflow, BigQuery, dbt, Docker, Kubernetes, Terraform, CI/CD
 
-### 🧠 Baxel – AI Spec-to-Backend System
-- Built a production-grade full-stack platform (Next.js, FastAPI, Supabase) transforming natural-language specs into backend artifacts (schemas, APIs, migrations, business logic) via a **7-stage AI pipeline**.  
+## What I'm interested in
 
-- Implemented **plan-based usage enforcement** (project limits, run limits, per-project caps) with strict API gating to support monetization and prevent abuse.  
+LLM applications and agents, retrieval, applied machine learning, and the backend and data engineering that makes them reliable.
 
-- Designed a **multi-stage AI refinement pipeline** (entity resolution, relationships, rule standardization, SQL mapping) improving backend consistency and developer trust.  
+## Certifications
 
----
-
-### 🌱 BioBloom – AI Driven Farm Intelligence Platform
-- Built a scalable agri-tech platform processing farm and simulation data through structured pipelines with real-time APIs and efficient batching.  
-
-- Developed a decision engine for crop planning, waste utilization, and pest prediction using embeddings, rule-based logic, and parallel inference workflows.  
-
-- Implemented asynchronous pipelines and deployment workflows ensuring **zero-downtime releases** and stable performance.  
-
-- Engineered a blockchain-based traceability system using Hyperledger Fabric with hybrid on/off-chain architecture for tamper-proof tracking.  
-
----
-
-## 📈 GitHub Stats
-
-<p align="center">
-
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Kushal-Raj-G-S&theme=tokyonight&hide_border=true" width="48%" />
-</p>
-
----
-
-## 📝 Current Focus
-
-- Building production-ready AI systems  
-- Scaling AI pipelines for real-world workloads  
-- Designing backend systems that handle real users  
-
----
-
-## 📬 Connect
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/kushal-raj-g-s/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://github.com/Kushal-Raj-G-S"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="https://www.kushalrajgs.in"><img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge"/></a>
-</p>
-
----
-
-<p align="center">
-  <i>Ship systems that scale. Not demos that break.</i>
-</p>
+- Oracle Agentic AI Certified Foundations Associate (2026)
+- Oracle Cloud Infrastructure Certified AI Foundations Associate (2026)
